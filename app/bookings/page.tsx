@@ -24,6 +24,11 @@ export default async function BookingsPage() {​
                   <td><Link href={`/resources/${b.resource.slug}`} className="underline">{b.resource.name}</Link></td>​
                   <td>{b.resource.building.name}</td>​
                   <td>{formatSlot(b.startsAt, b.endsAt)}</td>​
+                  <td>​
+                    <Link href={`/bookings/${b.id}`}>​
+                      {formatSlot(b.startsAt, b.endsAt)}​
+                    </Link>​
+                  </td>​
                 </tr>​
               ))}​
             </tbody>​
